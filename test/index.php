@@ -8,7 +8,6 @@ if (!isset($_GET['test'])) {
 
 // Convert to string and apply strict XSS protection
 $input = (string)$_GET['test'];
-$sanitized = htmlspecialchars($input, ENT_QUOTES | ENT_HTML5 | ENT_SUBSTITUTE, 'UTF-8', true);
-echo $sanitized;
+echo htmlspecialchars($input, ENT_QUOTES | ENT_HTML5, 'UTF-8', true);
 
 ?>
