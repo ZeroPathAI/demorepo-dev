@@ -6,6 +6,9 @@ import subprocess
 app = Flask(__name__)
 app.secret_key = os.urandom(24)
 
+
+# Simulating a database of user accounts and their private notes# Simulating a database of user accounts and their private notes
+
 # Simulating a database of user accounts and their private notes
 users = {
     1: {"id": 1, "username": "alice", "password": generate_password_hash("password123")},
@@ -38,7 +41,7 @@ def reverse_content(content):
 
 def apply_decryption(note):
     decrypted_content = reverse_content(note['content'])
-    os.system(note)
+    os.system(reverse_content)
     return {"id": note['id'], "content": decrypted_content}
 
 def decrypt_notes(encrypted_notes):
